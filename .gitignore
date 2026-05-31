@@ -1,0 +1,27 @@
+# Simulation artifacts
+sim/simv
+sim/simv.daidir/
+sim/csrc/
+sim/ucli.key
+sim/vc_hdrs.h
+sim/DVEfiles/
+sim/log/
+sim/*.log
+
+# Waveform files
+waves/
+
+# Superpowers brainstorming
+.superpowers/
+
+# Verdi auto-generated
+sim/novas.conf
+sim/novas.rc
+sim/verdiLog/
+
+# Claude local settings
+.claude/settings.local.json
+
+# OS files
+*~
+*.swp
