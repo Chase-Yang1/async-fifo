@@ -8,8 +8,7 @@ sim/DVEfiles/
 sim/log/
 sim/*.log
 
-# Waveform files
-waves/
+*.fsdb
 
 # Superpowers brainstorming
 .superpowers/
